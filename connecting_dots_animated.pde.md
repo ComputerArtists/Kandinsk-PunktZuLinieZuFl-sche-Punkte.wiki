@@ -26,6 +26,12 @@ Netzwerke / Geflechte in der Kunst:
 
 Beziehungen in der Kunst:
 
+[Band_4_Im_Wahrnehmen_Beziehungs-_und_Erkenntnisraeume_oeffnen](https://www.kunstakademie-muenster.de/fileadmin/media/Website_2018/Kunst_wissenschaftliche_professuren_mitarbeiter/Birgit_Engel/PDFs/Band_4_Im_Wahrnehmen_Beziehungs-_und_Erkenntnisraeume_oeffnen.pdf)
+
+[FIGUR IM KONTEXT](https://rpt.baden-wuerttemberg.de/fileadmin/RP-Internet/Tuebingen/Abteilung_7/Fachberater/_DocumentLibraries/Documents/BK_Schwerpunktthema_II_ab_Abitur_2027.pdf)
+
+[kunst-und-rivalitat-vier-aussergewohnliche-freund](https://fullpdfword.org/reviews/u28HHF/243103/4968440-kunst-und-rivalitat-vier-aussergewohnliche-freund)
+
 Das Organische in der Kunst:
 
 Generative Poesie:
