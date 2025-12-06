@@ -8,7 +8,7 @@ Inhalt dieser Sammlung (jeweils ein .pde-File):
 
 [points_and_lines_minimal.pde](url) – Ruhige Netzwerke aus Punkten und zarten Verbindungen
 
-connecting_dots_animated.pde – Schwebende Punkte mit dynamischen Linien (inkl. Export-Modus)
+[text](url) – Schwebende Punkte mit dynamischen Linien (inkl. Export-Modus)
 
 circles_only_four_modes.pde – Vier völlig unterschiedliche Bilder, nur aus Kreisen
 
