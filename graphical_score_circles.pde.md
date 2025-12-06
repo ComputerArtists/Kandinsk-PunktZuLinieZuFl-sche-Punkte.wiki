@@ -18,9 +18,27 @@ Kandinsky hätte sie geliebt.
 
 Graphische Notation:
 
+[Partituren zum Lesen und Schauen](https://storage.gmth.de/zgmth/pdf/1001)
+
+[Graphische-Notation-Wik](https://de.scribd.com/doc/219701180/Graphische-Notation-Wik)
+
+[Spuren, Linien, Klänge und die graphische Notation als Grenzfall](https://brill.com/downloadpdf/edcollchap-oa/book/9783846767146/BP000009.pdf?srsltid=AfmBOooUC37t-eXeB-RjfSA13Kcnbo9-utWujpUe37h787DFsI7Qlcd7)
+
 Lesen von graphischen Notationen:
 
+[Bild und Musik / Musik und Bild](https://www.bundesakademie-trossingen.de/fileadmin/user_upload/Bibliothek_Schriftenreihe/SR%20Band%2012.pdf)
+
+[brown_notation-neuer-musik](https://schott-campus.com/wp-content/uploads/2016/04/brown_notation-neuer-musik.pdf)
+
+[Text_Geschichte_der_Notation_internet](https://www.parforcehornmusik.de/images/Hornbrief/2019-09_Geschichte_der_Notation/Text_Geschichte_der_Notation_internet.pdf)
+
 graphische Notationen bei Karlheinz Stockhausen:
+
+[Graphic Notation (2007)](https://openaccess.city.ac.uk/id/eprint/6476/1/Graphic%20Notation%20%282007%29.pdf)
+
+[Graphic Notation and Musical Graphics](https://mumia.art.pte.hu/mami/tartalom/oktatasi_anyagok/notacio/_cikkek/Graphic%20Notation.pdf)
+
+[Zeitgenössische Musik und Schule](https://miz.org/artikel/studie_zm.pdf)
 
 graphissche Notationen bei Iannis Xenakis:
 
