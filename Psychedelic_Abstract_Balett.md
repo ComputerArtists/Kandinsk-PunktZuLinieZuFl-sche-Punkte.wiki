@@ -18,7 +18,19 @@ Ich wünsche euch noch viel Spaß an meinem Psychedelic Abstract Ballet!
 
 Psycedelische Kunst:
 
+[Psychedelische_Kunst Wkipedia](https://de.wikipedia.org/wiki/Psychedelische_Kunst)
+
+[psy-kunst](https://www.sterneck.net/stern/psy-kunst/)
+
+[mushroom_2015_03](https://epub.sub.uni-hamburg.de/epub/volltexte/2016/57866/pdf/mushroom_2015_03.pdf)
+
 Abstrakte Kunst:
+
+[„Abstrakte Kunst – emotionale Universalsprache?“](https://phaidra.univie.ac.at/download/o:1320675)
+
+[Die_Abstraktion_in_der_modernen_Kun](https://bibliotekanauki.pl/articles/487953.pdf)
+
+[Neue Abstraktion in der aktuellen Malerei](https://fath-contemporary.de/images/Kunstforum-(838F23FF-9C69-1004-9B3F-871068991234).pdf)
 
 Ballet:
 
