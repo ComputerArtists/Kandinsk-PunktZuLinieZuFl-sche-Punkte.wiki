@@ -18,6 +18,12 @@ Abstract Psychedelic Ballet:
 
 Netzwerke / Geflechte in der Kunst:
 
+[Museum Sinclair-Haus | Blattwerke 09 | „Geflechte und Gespinste“ ](https://kunst-und-natur.de/files/Museum-Sinclair-Haus/Blattwerke/Blattwerke_09/19_shiota_blattwerke_09.pdf)
+
+[Networking Arts Education. Zur Bedeutung von Vernetzung in der Lehrer*innenbildung in den ästhetischen Fächern](https://zkmb.de/networking-arts-education-zur-bedeutung-von-vernetzung-in-der-lehrerinnenbildung-in-den-aesthetischen-faechern/?print=pdf)
+
+[NetzKunst_und_ihr_Status_Kunst](https://www.researchgate.net/publication/338690572_NetzKunst_und_ihr_Status_Kunst)
+
 Beziehungen in der Kunst:
 
 Das Organische in der Kunst:
