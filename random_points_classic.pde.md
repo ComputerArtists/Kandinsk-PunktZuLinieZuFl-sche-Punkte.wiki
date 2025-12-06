@@ -16,7 +16,7 @@ Processing:
 
 [processing_benfry](https://www.hrenatoh.net/curso/processing/processing_benfry.pdf)
 
-[[Learn Processing in Y Minutes](https://learnxinyminutes.com/de/processing/)](https://learnxinyminutes.com/de/processing/)
+[Learn Processing in Y Minutes](https://learnxinyminutes.com/de/processing/)](https://learnxinyminutes.com/de/processing/)
 
 Processing verus Blender:
 
