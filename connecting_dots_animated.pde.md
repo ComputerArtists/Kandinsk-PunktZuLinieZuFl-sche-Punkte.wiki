@@ -34,5 +34,16 @@ Beziehungen in der Kunst:
 
 Das Organische in der Kunst:
 
+[Das Kunstwerk als autonomer Organismus. Paul Klee, Friedrich Hebbel und Wilhelm Worringer](https://www.ritsumei.ac.jp/acd/re/k-rsc/lcs/kiyou/pdf_24-1/RitsIILCS_24.1pp.11-17KERSTEN.pdf)
+
+[Der Körper der Kunst](https://wwwhomes.uni-bielefeld.de/jgrave/publ/postscriptum%20.pdf)
+
+[organic-geometry-book](https://eberhard-ross.de/wp-content/uploads/2016/09/organic-geometry-book-Kopie.pdf)
+
 Generative Poesie:
 
+[Dichtungsgeneratoren](https://www.netzliteratur.net/bachleitner/VOdigilit3.1.pdf)
+
+[Generative_Poetry_and_Social_Media_Exploring_Creativity_and_Identity_in_the_Algorithmic_Age](https://www.researchgate.net/publication/392846051_Generative_Poetry_and_Social_Media_Exploring_Creativity_and_Identity_in_the_Algorithmic_Age)
+
+[generatives_schreiben](https://www.uni-due.de/imperia/md/content/prodaz/generatives_schreiben.pdf)
