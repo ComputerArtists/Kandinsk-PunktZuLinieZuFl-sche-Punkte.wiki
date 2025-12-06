@@ -15,3 +15,13 @@ Damit war das Psychedelic Abstract Ballet geboren. Kommen wir kurz zur Erklärun
     Ballet: Wie im richtigen Ballett geht es mir darum, Geschichten durch Bild/Bewegung und Klang/Untermalung zu erzählen (nur dass es sich bei diesen Geschichten zum Teil auch um mathematisch-logische Themen handelt).
 
 Ich wünsche euch noch viel Spaß an meinem Psychedelic Abstract Ballet! 
+
+Psycedelische Kunst:
+
+Abstrakte Kunst:
+
+Ballet:
+
+Ausdruckstanz:
+
+Wassily Kandinsky und der Tanz:
