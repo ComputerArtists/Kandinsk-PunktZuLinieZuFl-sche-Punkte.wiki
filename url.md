@@ -18,7 +18,15 @@ Der Punkt bei Kandinsky:
 
 Die Linie bei Kandinsky:
 
+[Rund-um-die-Linie,-1943](https://www.meisterdrucke.de/kunstdrucke/Wassily-Kandinsky/705558/Rund-um-die-Linie,-1943.html)
+
+[Kreuzende-Linien,-1923](https://www.meisterdrucke.de/kunstdrucke/Wassily-Kandinsky/557692/Kreuzende-Linien,-1923.html)
+
+[wassily-kandinsky-linie](https://mondialart.de/produkt/wassily-kandinsky-linie-20-x-52-cm/)
+
 Das Monocrome in der Kunst:
+
+
 
 Was ist Suprematismus:
 
