@@ -36,8 +36,14 @@ Was ist Suprematismus:
 
 [Vom Kubismus zum Suprematismus](https://www.artfritz.ch/webfotos/PDF/malewitsch_suprematismus.pdf)
 
-[[Suprematismus Primärliteratur](https://files.germany.ru/wwwthreads/files/4354-13169375-Avantgarde_bibliographie.pdf)](https://files.germany.ru/wwwthreads/files/4354-13169375-Avantgarde_bibliographie.pdf)
+[Suprematismus Primärliteratur](https://files.germany.ru/wwwthreads/files/4354-13169375-Avantgarde_bibliographie.pdf)
 
 [Die universelle Freiheit der Formen!](https://art-affair.net/suprematismus/?srsltid=AfmBOopoJ6NQZx80BuQGfDDlEMFaQKrlYlmt9bUdSNJOqZHtWBqej0vo)
 
 Joan Miro:
+
+[moma_catalogue_1933](https://assets.moma.org/documents/moma_catalogue_1933_300062190.pdf)
+
+[galerie-boisseree](https://www.galerie-boisseree.com/images/artists/Miro/Miro_2012.pdf)
+
+[Schirn_Presse_Miro_Wandtexte](https://www.schirn.de/wp-content/uploads/2025/01/05_Schirn_Presse_Miro_Wandtexte_dt.pdf)
