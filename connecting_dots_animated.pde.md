@@ -8,7 +8,13 @@ Drücke die Leertaste für ein neues Universum.
 Drücke „r“, um die Reise als Bildsequenz festzuhalten.
 Ein Stück generative Poesie aus purem Punkt und Linie – in Bewegung.
 
-Abstract Psychedelic Ballet: 
+Abstract Psychedelic Ballet:
+
+[To Dance in the Age of No-Future](https://www.diva-portal.org/smash/get/diva2:1380858/FULLTEXT01.pdf)
+
+[Visionary arts and contemporary architecture of psychedelic trance festivals used in public space in Warsaw](https://repositum.tuwien.at/bitstream/20.500.12708/8343/2/Alibasic%20Vanja%20-%202018%20-%20Visionary%20arts%20and%20contemporary%20architecture%20of...pdf)
+
+[text](url)
 
 Netzwerke / Geflechte in der Kunst:
 
