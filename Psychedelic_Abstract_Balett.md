@@ -42,6 +42,24 @@ Ballet:
 
 Ausdruckstanz:
 
+[Zwischen Ausdruckstanz und Postmodern Dance](https://refubium.fu-berlin.de/bitstream/handle/fub188/7840/00_peter.pdf?sequence=1&isAllowed=y)
 
+[Hier Tanzt der Leib](http://zaeb.net/wordpress/wp-content/uploads/2021/01/Text_7_Oberhaus.pdf)
+
+[Tanz- und Bewegungstherapie](https://www.uniklinikum-dresden.de/de/das-klinikum/kliniken-polikliniken-institute/pso/download/copy_of_patienteninfoblatt_bew-therapie.pdf)
 
 Wassily Kandinsky und der Tanz:
+
+[Farbe Klang Körper: Zur Bewegungsästhetik in Wassily Kandinskys Bühnenkomposition „Der gelbe Klang“](https://musikbewegung.de/fileadmin/pdf/Hausarbeiten_PDF/Diplomarbeit_AnnaPetzer_Teil_1.pdf)
+
+[Dynamisierung des Körpers](https://www.rosebreuss.com/download/rosebreuss.pdf)
+
+[ARCHITEKTONISCHE UND PHÄNOMENOLOGISCHE ASPEKTE IN DER MALEREI VON WASSILY KANDINSKY: VON EINER TOPOLOGIE-GEOMETRIE BIS HIN ZUR MUSIKALISCH-EXISTENZIELLEN DIMENSION](https://sciendo.com/2/v2/download/article/10.2478/saec-2023-0021.pdf)
+
+Blender:
+
+[Blender.org](https://docs.blender.org/manual/de/dev/)
+
+[Blender.org Animation](https://www.blender.org/features/animation/)
+
+[animationen-in-blender-erstellen](https://www.commatec.de/animationen-in-blender-erstellen/)
