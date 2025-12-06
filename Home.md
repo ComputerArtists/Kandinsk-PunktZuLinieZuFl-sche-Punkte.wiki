@@ -6,7 +6,7 @@ Inhalt dieser Sammlung (jeweils ein .pde-File):
 
 [kandinsky_inspired.pde](kandinsky_inspired.pde) – Statische, farbige Komposition im Geist von Komposition VIII
 
-[points_and_lines_minimal.pde](url) – Ruhige Netzwerke aus Punkten und zarten Verbindungen
+[points_and_lines_minimal.pde](points_and_lines_minimal.pde) – Ruhige Netzwerke aus Punkten und zarten Verbindungen
 
 [connecting_dots_animated.pde](url) – Schwebende Punkte mit dynamischen Linien (inkl. Export-Modus)
 
