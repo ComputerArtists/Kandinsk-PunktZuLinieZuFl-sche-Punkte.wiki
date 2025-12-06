@@ -14,8 +14,7 @@ Inhalt dieser Sammlung (jeweils ein .pde-File):
 [rhythm_of_circles.pde](rhythm_of_circles.pde) – Hypnotische, polyrhythmische Kreis-Animation
 
 [graphical_score_circles.pde](graphical_score_circles.pde) – Abstrakte, spielbare grafische Partitur aus Kreisen und Punkten
-
-random_points_classic.pde – Der allererste Punkteschwarm (für Vollständigkeit)
+[random_points_classic.pde](random_points_classic.pde) – Der allererste Punkteschwarm (für Vollständigkeit)
 
 Bedienung (gemeinsam für fast alle Skripte):
 
