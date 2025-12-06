@@ -4,7 +4,7 @@ Eine Sammlung generativer Processing-Skripte
 Thema: Wassily Kandinsky – Punkt und Linie zu Fläche (mit Schwerpunkt Punkt/Kreis)
 Inhalt dieser Sammlung (jeweils ein .pde-File):
 
-[kandinsky_inspired.pde](url) – Statische, farbige Komposition im Geist von Komposition VIII
+[kandinsky_inspired.pde](kandinsky_inspired.pde) – Statische, farbige Komposition im Geist von Komposition VIII
 
 [points_and_lines_minimal.pde](url) – Ruhige Netzwerke aus Punkten und zarten Verbindungen
 
