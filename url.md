@@ -10,6 +10,12 @@ Minimalismus, der unter die Haut geht.
 
 Der Punkt bei Kandinsky:
 
+[weisser-punkt-komposition-248](https://shk-museum.de/kunstwerk/weisser-punkt-komposition-248/)
+
+[kandinsky-freie-kurve-auf-den-punkt-gebracht](https://permild-rosengreen.de/shop/159-poster/7842-kandinsky-freie-kurve-auf-den-punkt-gebracht/)
+
+[wassily-kandinsky-gebogener-punkt-1924](https://www.whoppah.com/de/produkte/wassily-kandinsky-gebogener-punkt-1924-in-der-platte-signiert-J2QRFLTLL0HW)
+
 Die Linie bei Kandinsky:
 
 Das Monocrome in der Kunst:
