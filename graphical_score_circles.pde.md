@@ -42,4 +42,16 @@ graphische Notationen bei Karlheinz Stockhausen:
 
 graphissche Notationen bei Iannis Xenakis:
 
+[„To see music express itself in animated notation“](https://journals.ub.uni-heidelberg.de/index.php/kunsttexte/article/download/91644/86593)
+
+[SYMMETRIE UND VARIATION ALS KOMPOSITORISCHE PRINZIPIEN](https://refubium.fu-berlin.de/bitstream/handle/fub188/9925/davorin_kempf_diss.pdf?sequence=1&isAllowed=y)
+
+[from-xenakiss-upic-to-graphic-notation-today](https://zkm.de/en/from-xenakiss-upic-to-graphic-notation-today)
+
 Das UPIC System:
+
+[The UPIC system as an instrument of learning](https://www.cogsci.ed.ac.uk/~richard/respubs/music.pdf)
+
+[The UPIC System: A User's Report](https://rohandrape.net/ut/rttcc-text/Lohner1986b.pdf)
+
+[UPISketch: The UPIC idea and its current applications for initiating new audiences to music](https://www.researchgate.net/publication/337634851_UPISketch_The_UPIC_idea_and_its_current_applications_for_initiating_new_audiences_to_music)
