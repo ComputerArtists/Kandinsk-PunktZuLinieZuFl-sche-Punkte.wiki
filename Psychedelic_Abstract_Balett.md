@@ -34,6 +34,14 @@ Abstrakte Kunst:
 
 Ballet:
 
+[Ballett: Die Geschichte des Tanzes](https://www.gymnasium-wuerselen.de/wp-content/uploads/2016/12/Ballet.pdf)
+
+[Das_kleine_La_Balance_Ballettlexikon](https://www.ballettlabalance.de/pdf/Das_kleine_La_Balance_Ballettlexikon.pdf)
+
+[A step-by-step guide to the secrets of ballet](https://yun.vpsxb.net/ebook/DK%E8%8B%B1%E8%AF%AD%E5%90%88%E9%9B%86%20%E7%99%BE%E7%A7%91%E7%BB%98%E6%9C%AC.%E5%88%86%E7%BA%A7%E9%98%85%E8%AF%BB.%E8%AF%AD%E6%B3%95.%E7%BB%83%E4%B9%A0%E5%86%8C/DK1000%E6%9C%AC/How%20to...Ballet%202011.pdf)
+
 Ausdruckstanz:
+
+
 
 Wassily Kandinsky und der Tanz:
