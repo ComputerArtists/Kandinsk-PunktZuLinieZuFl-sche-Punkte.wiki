@@ -14,7 +14,7 @@ Abstract Psychedelic Ballet:
 
 [Visionary arts and contemporary architecture of psychedelic trance festivals used in public space in Warsaw](https://repositum.tuwien.at/bitstream/20.500.12708/8343/2/Alibasic%20Vanja%20-%202018%20-%20Visionary%20arts%20and%20contemporary%20architecture%20of...pdf)
 
-[Psychedelic Abstract Balett](Psychedelic Abstract Balett)
+[Psychedelic Abstract Balett](Psychedelic_Abstract_Balett)
 
 Netzwerke / Geflechte in der Kunst:
 
