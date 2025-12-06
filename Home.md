@@ -11,7 +11,7 @@ Inhalt dieser Sammlung (jeweils ein .pde-File):
 [connecting_dots_animated.pde](connecting_dots_animated.pde) – Schwebende Punkte mit dynamischen Linien (inkl. Export-Modus)
 [circles_only_four_modes.pde](circles_only_four_modes.pde) – Vier völlig unterschiedliche Bilder, nur aus Kreisen
 
-rhythm_of_circles.pde – Hypnotische, polyrhythmische Kreis-Animation
+[rhythm_of_circles.pde](rhythm_of_circles.pde) – Hypnotische, polyrhythmische Kreis-Animation
 
 graphical_score_circles.pde – Abstrakte, spielbare grafische Partitur aus Kreisen und Punkten
 
