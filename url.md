@@ -26,8 +26,18 @@ Die Linie bei Kandinsky:
 
 Das Monocrome in der Kunst:
 
+[Fehrenbach_The_colors_of_monochrome_sculpture_2020](https://archiv.ub.uni-heidelberg.de/artdok/7898/1/Fehrenbach_The_colors_of_monochrome_sculpture_2020.pdf)
 
+[LOCATING THE MONOCHROME](https://ualresearchonline.arts.ac.uk/id/eprint/588/10/MONO_talk_rome_dt.pdf)
+
+[monochrome-darkness-and-light-in-contemporary-art](https://dokumen.pub/monochrome-darkness-and-light-in-contemporary-art-9780755603732-9781784530488.html)
 
 Was ist Suprematismus:
+
+[Vom Kubismus zum Suprematismus](https://www.artfritz.ch/webfotos/PDF/malewitsch_suprematismus.pdf)
+
+[[Suprematismus Primärliteratur](https://files.germany.ru/wwwthreads/files/4354-13169375-Avantgarde_bibliographie.pdf)](https://files.germany.ru/wwwthreads/files/4354-13169375-Avantgarde_bibliographie.pdf)
+
+[Die universelle Freiheit der Formen!](https://art-affair.net/suprematismus/?srsltid=AfmBOopoJ6NQZx80BuQGfDDlEMFaQKrlYlmt9bUdSNJOqZHtWBqej0vo)
 
 Joan Miro:
