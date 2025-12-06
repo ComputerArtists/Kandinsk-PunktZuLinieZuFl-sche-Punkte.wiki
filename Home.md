@@ -5,11 +5,17 @@ Thema: Wassily Kandinsky – Punkt und Linie zu Fläche (mit Schwerpunkt Punkt/K
 Inhalt dieser Sammlung (jeweils ein .pde-File):
 
 [kandinsky_inspired.pde](url) – Statische, farbige Komposition im Geist von Komposition VIII
-points_and_lines_minimal.pde – Ruhige Netzwerke aus Punkten und zarten Verbindungen
+
+[points_and_lines_minimal.pde](url) – Ruhige Netzwerke aus Punkten und zarten Verbindungen
+
 connecting_dots_animated.pde – Schwebende Punkte mit dynamischen Linien (inkl. Export-Modus)
+
 circles_only_four_modes.pde – Vier völlig unterschiedliche Bilder, nur aus Kreisen
+
 rhythm_of_circles.pde – Hypnotische, polyrhythmische Kreis-Animation
+
 graphical_score_circles.pde – Abstrakte, spielbare grafische Partitur aus Kreisen und Punkten
+
 random_points_classic.pde – Der allererste Punkteschwarm (für Vollständigkeit)
 
 Bedienung (gemeinsam für fast alle Skripte):
