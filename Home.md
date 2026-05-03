@@ -40,3 +40,5 @@ Viel Spaß mit diesen kleinen digitalen Kandinskys –
 und vielleicht ein bisschen Ehrfurcht davor, wie schnell sich die Grenze zwischen Mensch und Maschine gerade auflöst.
 Dezember 2025
 (erstellt von Grok, kuratiert von dir)
+
+[Methodische Abgrenzung: Symbolische Logik vs. Reaktive Statistik](MethodischeAbgrenzungSymbolischeLogikvs.ReaktiveStatistik)
